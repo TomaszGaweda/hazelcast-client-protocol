@@ -61,6 +61,12 @@ methods:
           since: "2.1"
           doc: |
             Whether the row page is the last.
+        - name: updateCount
+          type: long
+          nullable: false
+          since: "2.1"
+          doc: |
+            The number of updated rows.
         - name: error
           type: SqlError
           nullable: true
@@ -204,6 +210,12 @@ methods:
           since: "2.2"
           doc: |
             Row page.
+        - name: updateCount
+          type: long
+          nullable: false
+          since: "2.2"
+          doc: |
+            The number of updated rows.
         - name: error
           type: SqlError
           nullable: true
