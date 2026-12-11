@@ -78,7 +78,7 @@ methods:
           nullable: false
           since: "2.11"
           doc: |
-            Is true, the result have returned some rows.
+            Is true, the result has returned some rows.
   - id: 2
     name: fetch_reserved
     since: "2.1"
