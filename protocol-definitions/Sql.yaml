@@ -239,7 +239,7 @@ methods:
           nullable: false
           since: "2.11"
           doc: |
-            Is true, the result have returned some rows.
+            Is true, the result has returned some rows.
   - id: 5
     name: fetch
     since: "2.2"
